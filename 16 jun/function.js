@@ -24,7 +24,7 @@
 //  Q6. Write a named function that returns a random number between 1 and 100.
 
 // function randomNumber() {
-//     return Math.floor(Math.random() * 100) + 1;
+//     return parseInt(Math.random() * 100) + 1;
 // }
 
 // console.log(randomNumber());
